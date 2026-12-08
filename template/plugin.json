@@ -1,0 +1,14 @@
+{
+  "id": "my-plugin",
+  "name": "My plugin",
+  "version": "0.1.0",
+  "description": "What it does, in a sentence or two.",
+  "author": "you",
+  "url": "https://github.com/you/your-repo",
+  "min_wavelength": "1.0.0",
+  "page": { "js": ["plugin.js"], "css": [] },
+  "server": "server.py",
+  "settings": [
+    { "key": "greeting", "label": "Greeting", "type": "text", "default": "Hello", "help": "Shown when a song starts" }
+  ]
+}

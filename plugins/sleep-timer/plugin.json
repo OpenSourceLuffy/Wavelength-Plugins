@@ -1,0 +1,13 @@
+{
+  "id": "sleep-timer",
+  "name": "Sleep timer",
+  "version": "1.0.0",
+  "description": "Stops the radio after a while - for falling asleep to a station. Adds a Sleep button under Now Playing's controls.",
+  "author": "OpenSourceLuffy",
+  "url": "https://github.com/OpenSourceLuffy/Wavelength-plugins/tree/main/plugins/sleep-timer",
+  "min_wavelength": "1.0.0",
+  "page": { "js": ["sleep-timer.js"], "css": ["sleep-timer.css"] },
+  "settings": [
+    { "key": "choices", "label": "Choices (minutes)", "type": "text", "default": "15, 30, 45, 60, 90", "help": "Separated by commas" }
+  ]
+}

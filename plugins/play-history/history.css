@@ -1,0 +1,13 @@
+/* Play history's list - in the page's theme colours */
+.ph-box { position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, .45); display: flex; align-items: flex-end; justify-content: center; }
+.ph-in { background: var(--bg); color: var(--ink); width: 100%; max-width: 640px; max-height: 85vh; overflow: auto; border-radius: 16px 16px 0 0;
+  padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); box-shadow: var(--shadow); }
+.ph-top { display: flex; align-items: center; justify-content: space-between; }
+.ph-top h2 { margin: 0; font-size: 22px; }
+.ph-list { list-style: none; margin: 10px 0; padding: 0; }
+.ph-list li { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.ph-list img, .ph-list li > span { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; flex: none; background: var(--bg-2); }
+.ph-list div { flex: 1; min-width: 0; }
+.ph-list b, .ph-list small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ph-list small { color: var(--ink-2); font-size: 13px; }
+.ph-list time { color: var(--ink-3); font-size: 12px; flex: none; }

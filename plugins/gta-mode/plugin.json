@@ -1,0 +1,15 @@
+{
+  "id": "gta-mode",
+  "name": "GTA mode",
+  "version": "1.0.0",
+  "description": "For a library of GTA radio stations: the GTA games' own themes and \"Match the Game\", GTA VI and GTA V first with the older games under Classics, GTA wording, \"GTA Radio\" as the name (unless you've set your own), and the DJ talking up to 10 s over songs - the games' intros are made for it. The GTA logo isn't included: upload your own in Settings -> Your radio.",
+  "author": "OpenSourceLuffy",
+  "url": "https://github.com/OpenSourceLuffy/Wavelength-plugins/tree/main/plugins/gta-mode",
+  "min_wavelength": "1.0.0",
+  "page": { "js": ["gta-mode.js"], "css": ["gta-mode.css"] },
+  "defaults": {
+    "brand_name": "GTA Radio",
+    "dj_over_max": 10,
+    "words": { "like-one": "like the game", "like-all": "like the games" }
+  }
+}

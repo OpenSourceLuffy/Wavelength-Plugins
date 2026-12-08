@@ -1,0 +1,44 @@
+{
+  "name": "Wavelength plugins",
+  "plugins": [
+    {
+      "id": "gta-mode",
+      "name": "GTA mode",
+      "version": "1.0.0",
+      "description": "For a library of GTA radio stations: the GTA games' own themes and \"Match the Game\", GTA VI and GTA V first with the older games under Classics, GTA wording, \"GTA Radio\" as the name (unless you've set your own), and the DJ talking up to 10 s over songs - the games' intros are made for it. The GTA logo isn't included: upload your own in Settings -> Your radio.",
+      "author": "OpenSourceLuffy",
+      "url": "https://github.com/OpenSourceLuffy/Wavelength-plugins/tree/main/plugins/gta-mode",
+      "min_wavelength": "1.0.0",
+      "page": true,
+      "server": false,
+      "download": "dist/gta-mode-1.0.0.zip",
+      "sha256": "75827fe8d97de86cd7639182747e9ec2d3f138474f152474cee5d285139eca31"
+    },
+    {
+      "id": "play-history",
+      "name": "Play history",
+      "version": "1.0.0",
+      "description": "Keeps a list of every song the radio played to someone, on every station, and shows it from a History button under Now Playing. Its server part notes the songs; the page part shows them.",
+      "author": "OpenSourceLuffy",
+      "url": "https://github.com/OpenSourceLuffy/Wavelength-plugins/tree/main/plugins/play-history",
+      "min_wavelength": "1.0.0",
+      "page": true,
+      "server": true,
+      "download": "dist/play-history-1.0.0.zip",
+      "sha256": "7a22f7598460c290a85b8648a28b14ccb50384bb094c598e657fd1547a85a90c"
+    },
+    {
+      "id": "sleep-timer",
+      "name": "Sleep timer",
+      "version": "1.0.0",
+      "description": "Stops the radio after a while - for falling asleep to a station. Adds a Sleep button under Now Playing's controls.",
+      "author": "OpenSourceLuffy",
+      "url": "https://github.com/OpenSourceLuffy/Wavelength-plugins/tree/main/plugins/sleep-timer",
+      "min_wavelength": "1.0.0",
+      "page": true,
+      "server": false,
+      "download": "dist/sleep-timer-1.0.0.zip",
+      "sha256": "e8235cf84b62e611881400f9ce9ea4e60619dac92ed44f5800fa102b014cf077"
+    }
+  ]
+}

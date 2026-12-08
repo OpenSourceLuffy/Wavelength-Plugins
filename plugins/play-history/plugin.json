@@ -1,0 +1,15 @@
+{
+  "id": "play-history",
+  "name": "Play history",
+  "version": "1.0.0",
+  "description": "Keeps a list of every song the radio played to someone, on every station, and shows it from a History button under Now Playing. Its server part notes the songs; the page part shows them.",
+  "author": "OpenSourceLuffy",
+  "url": "https://github.com/OpenSourceLuffy/Wavelength-plugins/tree/main/plugins/play-history",
+  "min_wavelength": "1.0.0",
+  "server": "server.py",
+  "page": { "js": ["history.js"], "css": ["history.css"] },
+  "settings": [
+    { "key": "keep", "label": "Songs to keep", "type": "number", "default": 1000 },
+    { "key": "songs_only", "label": "Songs only", "type": "bool", "default": true, "help": "Leave out DJ talk, ads and shows" }
+  ]
+}
